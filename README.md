@@ -20,6 +20,6 @@ sudo make iso-bios   # or: make iso-uefi
 make run-qemu        # quick validation
 ```
 
-📁 The full OS tree — Flutter shell, overlay, firewall GUI, build scripts and docs — currently lives on the [**project branch**](https://github.com/cryptopeanutbutter/pharaoh-os/tree/codex/generate-complete-pharaoh-os-repository/pharaoh-os).
+📁 Full project, docs and scripts are under [`pharaoh-os/`](pharaoh-os/). See [`pharaoh-os/README.md`](pharaoh-os/README.md) and [`pharaoh-os/docs/`](pharaoh-os/docs/).
 
 > Early/experimental — the Flutter shell wants GPU acceleration; some apps ship as Flatpaks that finish downloading on first launch.
